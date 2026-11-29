@@ -127,9 +127,9 @@
             },
             {
                 "name": "5 Flies, Bulls",
-                "time": 40.79,
-                "player": "Grondious",
-                "url": "https://youtu.be/-KvAjbtm56E",
+                "time": 40.76,
+                "player": "graven_",
+                "url": "https://youtu.be/3Ona-goekvI",
                 "odds": "1/24",
                 "odds2": 3,
                 "odds3": 9,
@@ -151,9 +151,9 @@
             },
             {
                 "name": "6 Flies, Bulls",
-                "time": 41.28,
-                "player": "Quincely0",
-                "url": "https://youtu.be/20XK9n3JueU",
+                "time": 40.98,
+                "player": "graven_",
+                "url": "https://youtu.be/fnUT_daGErc",
                 "odds": "1/24",
                 "odds2": 3
             },
@@ -173,9 +173,9 @@
             },
             {
                 "name": "7 Flies, Bulls",
-                "time": 42.26,
+                "time": 41.96,
                 "player": "graven_",
-                "url": "https://youtu.be/BjyU2hzLh-E",
+                "url": "https://youtu.be/Hf6oOQoeQf0",
                 "odds": "1/12",
                 "odds2": 3
             },
@@ -253,6 +253,12 @@
                 "time": 43.78,
                 "player": "lewzr",
                 "url": "https://youtu.be/Ei57c2WMg0U"
+            },
+            {
+                "name": "Punches, 7 Flies, Tigers",
+                "time": 46.36,
+                "player": "HappyWolf",
+                "url": "https://youtu.be/TiBsmrSLD70"
             },
             {
                 "title": "Flies Regular Skip (Phase 1 Triples)"
@@ -1347,9 +1353,9 @@
             },
             {
                 "name": "No Umbrella",
-                "time": 45.63,
+                "time": 44.54,
                 "player": "Quincely0",
-                "url": "https://youtu.be/5nIrqgxieWQ"
+                "url": "https://youtu.be/aoTvqxnIxx4?t=41"
             },
             {
                 "title": "Doubles"
@@ -2320,16 +2326,16 @@
             },
             {
                 "name": "Clap Bubbles Dragon (Slowest)",
-                "time": 45.96,
+                "time": 45.51,
                 "player": "myekul",
-                "url": "https://youtu.be/BQ6A7uA0SAg",
+                "url": "https://youtu.be/13qlgpbJtt4",
                 "odds": "1/385"
             },
             {
                 "name": "Bubbles Clap Dragon (Slowest)",
-                "time": 45.58,
+                "time": 45.46,
                 "player": "myekul",
-                "url": "https://youtu.be/y3fXLb5hXUI",
+                "url": "https://youtu.be/DDRTEgSlTQU",
                 "odds": "1/385"
             },
             {
@@ -4037,9 +4043,9 @@
             },
             {
                 "name": "Cauldron, Bear",
-                "time": "41.00",
-                "player": "MarkinSws",
-                "url": "https://youtu.be/MvQ82ogPEwc"
+                "time": 39.88,
+                "player": "GamerAttack27",
+                "url": "https://youtu.be/GAMNFjWbLJ0"
             }
         ],
         "mortimerfreeze": [
@@ -4061,9 +4067,9 @@
             },
             {
                 "name": "Whale",
-                "time": "39.90",
-                "player": "ExclamationMarkYT",
-                "url": "https://youtu.be/9RbrSjc_0PA"
+                "time": 39.76,
+                "player": "Quincely0",
+                "url": "https://youtu.be/7TdWHPlUGxU"
             }
         ],
         "thehowlingaces": [
@@ -4207,6 +4213,12 @@
                 "url": "https://youtu.be/jMdRZ4RQ1yk"
             },
             {
+                "name": "LDS 5+1 Shakers",
+                "time": 51.48,
+                "player": "Quincely0",
+                "url": "https://youtu.be/N1Un3DslSRI?t=9"
+            },
+            {
                 "name": "L-SL",
                 "time": 52.49,
                 "player": "MarkinSws",
@@ -4279,6 +4291,18 @@
                 "time": 38.15,
                 "player": "myekul",
                 "url": "https://youtu.be/ycEX2EKm3rc"
+            },
+            {
+                "name": "2 HP Strat",
+                "time": 38.71,
+                "player": "myekul",
+                "url": "https://youtu.be/yA2vgYGmhpg"
+            },
+            {
+                "name": "2 HP Strat, 1-Charge Final",
+                "time": 38.75,
+                "player": "myekul",
+                "url": "https://youtu.be/CDXMQBMj3xo"
             }
         ],
         "thehowlingaces": [
@@ -4419,9 +4443,9 @@
             },
             {
                 "name": "LSL",
-                "time": 51.73,
-                "player": "myekul",
-                "url": "https://youtu.be/eYCNjX6PrVE"
+                "time": 51.65,
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/urby99GkuQo"
             },
             {
                 "name": "LDL 2P",
@@ -4470,9 +4494,9 @@
             },
             {
                 "name": "LSL 3P",
-                "time": 49.84,
+                "time": 49.82,
                 "player": "DaniStuff2345",
-                "url": "https://youtu.be/ZTuyj3HYtNw",
+                "url": "https://youtu.be/8F36cLlDMmE",
                 "viable": "It goes for 4+3 on SLD, which is difficult and risky."
             },
             {
@@ -5320,10 +5344,31 @@
         ],
         "beppitheclown": [
             {
-                "name": "",
-                "time": 41.66,
+                "name": "3B, 2B+, 5B",
+                "time": 41.62,
                 "player": "myekul",
-                "url": "https://youtu.be/VosNYOEgHBY"
+                "url": "https://youtu.be/eqHMG9v_WpY"
+            },
+            {
+                "name": "5B, 4B+, 2B+",
+                "time": "43.80",
+                "player": "myekul",
+                "url": "https://youtu.be/vs4H67ewDiI"
+            },
+            {
+                "name": "5B, 4B+, 5B+",
+                "time": 44.31,
+                "player": "myekul",
+                "url": "https://youtu.be/6GGgje04s60"
+            },
+            {
+                "title": "4-Cycle"
+            },
+            {
+                "name": "5B, 4B+, 5B+, 3B",
+                "time": 50.95,
+                "player": "myekul",
+                "url": "https://youtu.be/G3qRlytQ-Qw"
             }
         ],
         "grimmatchstick": [
