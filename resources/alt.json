@@ -144,9 +144,9 @@
             },
             {
                 "name": "5 Flies, Snakes",
-                "time": 42.74,
-                "player": "myekul",
-                "url": "https://youtu.be/W2bLCu9Ucd4",
+                "time": 41.98,
+                "player": "graven_",
+                "url": "https://youtu.be/l973M4j9yzA",
                 "odds": "1/24"
             },
             {
@@ -166,9 +166,9 @@
             },
             {
                 "name": "6 Flies, Snakes",
-                "time": 43.22,
-                "player": "myekul",
-                "url": "https://youtu.be/APBa43v8rF8",
+                "time": 42.34,
+                "player": "graven_",
+                "url": "https://youtu.be/PxDnsnPPY7Q",
                 "odds": "1/24"
             },
             {
@@ -188,9 +188,9 @@
             },
             {
                 "name": "7 Flies, Snakes",
-                "time": 43.34,
-                "player": "myekul",
-                "url": "https://youtu.be/zQMkUW3utME",
+                "time": 43.17,
+                "player": "graven_",
+                "url": "https://youtu.be/BCJUMBW8c64",
                 "odds": "1/12"
             },
             {
@@ -210,9 +210,9 @@
             },
             {
                 "name": "Punches, Snakes",
-                "time": 44.99,
-                "player": "lewzr",
-                "url": "https://youtu.be/6tt6L1itrvU",
+                "time": 44.95,
+                "player": "graven_",
+                "url": "https://youtu.be/nHUmpMGfnLM",
                 "odds": "1/6"
             },
             {
@@ -417,6 +417,12 @@
                 "time": "1:03.80",
                 "player": "Quincely0",
                 "url": "https://youtu.be/_cCNp2fvkdY"
+            },
+            {
+                "name": "Sagittarius, Trollnado",
+                "time": "1:04.06",
+                "player": "myekul",
+                "url": "https://youtu.be/YIdTA9ImIB4"
             },
             {
                 "title": "Parries, Accidental Hit"
@@ -671,12 +677,6 @@
                 "url": "https://youtu.be/khnldgO4n3M"
             },
             {
-                "name": "Gumball, Waffle, Cupcake",
-                "time": 33.17,
-                "player": "myekul",
-                "url": "https://youtu.be/xZ9e9EzJI0w"
-            },
-            {
                 "name": "Gumball, Candy Corn, Cupcake",
                 "time": 32.95,
                 "player": "lewzr",
@@ -702,9 +702,9 @@
             },
             {
                 "name": "Gumball, Cupcake, Jawbreaker",
-                "time": 36.47,
-                "player": "Misterbutter444",
-                "url": "https://youtu.be/-g2EcwDh5Ho?si=-9_XoWMkoscKn4g0&t=1571"
+                "time": 36.16,
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/A8d_wiMjBx4"
             },
             {
                 "name": "Jawbreaker, Waffle, Candy Corn",
@@ -738,9 +738,9 @@
             },
             {
                 "name": "Jawbreaker, Cupcake, Waffle",
-                "time": 35.24,
-                "player": "Misterbutter444",
-                "url": "https://youtu.be/-g2EcwDh5Ho?si=KuXuVV95e-IxRM_W&t=1978"
+                "time": 34.86,
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/Hia8HrQ2uvQ"
             },
             {
                 "name": "Jawbreaker, Cupcake, Candy Corn",
@@ -896,10 +896,22 @@
                 "url": "https://youtu.be/BSZw90sDBDw"
             },
             {
+                "name": "Gumball, Cupcake, Waffle",
+                "time": 32.78,
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/JcRPkuSykFg"
+            },
+            {
                 "name": "Gumball, Waffle, Candy Corn",
-                "time": 33.27,
+                "time": 33.17,
                 "player": "myekul",
-                "url": "https://youtu.be/wWKAT28guDs"
+                "url": "https://youtu.be/xZ9e9EzJI0w"
+            },
+            {
+                "name": "Gumball, Waffle, Cupcake",
+                "time": 33.45,
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/CMFn8gq9ie8"
             },
             {
                 "name": "Gumball, Waffle, Jawbreaker",
@@ -2652,7 +2664,7 @@
             {
                 "name": "",
                 "time": 25.88,
-                "player": "graven_",
+                "player": "Yuka",
                 "url": "https://youtu.be/HNnIA8hcsbs"
             },
             {
@@ -2740,6 +2752,24 @@
                 "time": 39.35,
                 "player": "graven_",
                 "url": "https://youtu.be/qFIc0yXmILs"
+            },
+            {
+                "name": "5 Flies, Tigers",
+                "time": 39.83,
+                "player": "graven_",
+                "url": "https://youtu.be/V_jMkq9TyK4"
+            },
+            {
+                "name": "Punches, Bulls",
+                "time": 42.38,
+                "player": "graven_",
+                "url": "https://youtu.be/o44QjBi47Zo"
+            },
+            {
+                "name": "Punches, Snakes",
+                "time": 43.14,
+                "player": "graven_",
+                "url": "https://youtu.be/C4aDmeGU42c"
             }
         ],
         "goopylegrande": [
@@ -2748,9 +2778,9 @@
             },
             {
                 "name": "4 Bounce",
-                "time": 17.16,
+                "time": 16.96,
                 "player": "Yuka",
-                "url": "https://youtu.be/8_1dKjsIv3A?t=18"
+                "url": "https://youtu.be/w5aH_meFCJg"
             },
             {
                 "title": "Parries"
@@ -2837,9 +2867,9 @@
         "baronessvonbonbon": [
             {
                 "name": "Waffle, Candy Corn, Cupcake",
-                "time": "25.30",
+                "time": 24.74,
                 "player": "graven_",
-                "url": "https://youtu.be/3U-CCBukoM8"
+                "url": "https://youtu.be/PurvgJ5nFPo"
             },
             {
                 "name": "Waffle, Candy Corn, Gumball",
@@ -2965,13 +2995,13 @@
         ],
         "beppitheclown": [
             {
-                "name": "3B",
+                "name": "3B (2B+)",
                 "time": 26.89,
                 "player": "Yuka",
                 "url": "https://youtu.be/EpQNXzP0PC8"
             },
             {
-                "name": "2B+",
+                "name": "2B+ (5B)",
                 "time": 27.87,
                 "player": "Yuka",
                 "url": "https://youtu.be/CD6fUOXUfH8"
@@ -2983,10 +3013,34 @@
                 "url": "https://youtu.be/i0w3v139dJ4"
             },
             {
-                "name": "3B++",
+                "name": "3B++ (5B)",
                 "time": 28.52,
                 "player": "graven_",
                 "url": "https://youtu.be/stQvMFCLvmk"
+            },
+            {
+                "name": "5B+ (3B)",
+                "time": 29.54,
+                "player": "graven_",
+                "url": "https://youtu.be/jhmYbybOto0"
+            },
+            {
+                "name": "5B, 4B+",
+                "time": 29.54,
+                "player": "graven_",
+                "url": "https://youtu.be/QdlvlsCDasY"
+            },
+            {
+                "name": "5B, 3B++",
+                "time": 29.58,
+                "player": "graven_",
+                "url": "https://youtu.be/PvAUtUskbXI"
+            },
+            {
+                "name": "4B+, 5B+",
+                "time": 29.87,
+                "player": "graven_",
+                "url": "https://youtu.be/wma9facb-ZA"
             }
         ],
         "grimmatchstick": [
@@ -3013,25 +3067,32 @@
         ],
         "drkahlsrobot": [
             {
-                "name": "TAS EX",
-                "time": 12.63,
-                "player": "Fintan0",
-                "url": "https://youtu.be/BvVKWxC9Ctk"
+                "title": "Standard Strats"
             },
             {
                 "name": "Luigi Swaps",
-                "time": 13.24,
+                "time": 12.79,
                 "player": "Yuka",
-                "url": "https://www.twitch.tv/yukaa_1030/clip/IgnorantStrongCurrySmoocherZ-YHjpSYz0MqdXLBQr"
+                "url": "https://youtu.be/ZUdIvul0nho?t=10"
             },
             {
                 "name": "No Luigi Swaps",
                 "time": 13.85,
                 "player": "Fintan0",
                 "url": "https://youtu.be/dTRHOJZYp0s"
+            },
+            {
+                "title": "Other"
+            },
+            {
+                "name": "TAS EX",
+                "time": 12.63,
+                "player": "Fintan0",
+                "url": "https://youtu.be/BvVKWxC9Ctk"
             }
         ],
         "sallystageplay": [
+            {"title":"Triples"},
             {
                 "name": "Phase 3 K.O.",
                 "time": 33.18,
@@ -3043,6 +3104,13 @@
                 "time": 34.43,
                 "player": "graven_",
                 "url": "https://youtu.be/ff8j8INPA7w?t=2"
+            },
+            {"title":"Doubles"},
+            {
+                "name": "Phase 4 K.O.",
+                "time": 35.84,
+                "player": "graven_",
+                "url": "https://youtu.be/Gn_fQ3EPi-M"
             }
         ],
         "wernerwerman": [
@@ -3479,17 +3547,16 @@
                 "title": "Spread EXs"
             },
             {
+                "name": "Lunge, Lunge, Pods",
+                "time": 34.98,
+                "player": "Quincely0",
+                "url": "https://youtu.be/F8vRz961h3w"
+            },
+            {
                 "name": "Lunge, Pods",
                 "time": 35.48,
                 "player": "myekul",
-                "url": "https://youtu.be/6VMBMYkZwuI",
-                "viable": "It goes for doubles, which is inconsistent."
-            },
-            {
-                "name": "Lunge, Lunge, Pods",
-                "time": 35.57,
-                "player": "Quincely0",
-                "url": "https://youtu.be/S2iW1ebfbq8"
+                "url": "https://youtu.be/6VMBMYkZwuI"
             },
             {
                 "title": "Spread EXs, Parries"
@@ -4074,16 +4141,24 @@
         ],
         "thehowlingaces": [
             {
-                "name": "",
+                "name": "3 Parries",
+                "time": 42.68,
+                "rta": 43.23,
+                "player": "Quincely0",
+                "url": "https://youtu.be/SywMWXoC-hA?t=14"
+            },
+            {
+                "name": "2 Parries",
                 "time": 43.63,
+                "rta": 43.99,
                 "player": "MarkinSws",
                 "url": "https://youtu.be/uf0yhInpcW8"
             },
             {
                 "name": "Parryless",
-                "time": 45.38,
-                "player": "ExclamationMarkYT",
-                "url": "https://youtu.be/sdHkVtUKhdk"
+                "time": 44.57,
+                "player": "Quincely0",
+                "url": "https://youtu.be/9TtCAeaBMvo"
             }
         ],
         "estherwinchester": [
@@ -4311,10 +4386,9 @@
             },
             {
                 "name": "Left Cat, No Delay",
-                "time": 41.71,
-                "player": "myekul",
-                "url": "https://youtu.be/O_5xBeKCWmA",
-                "viable": "It blindly guesses the Phase 3 laser pattern, which is risky."
+                "time": "41.60",
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/t6JrWY8KxOU"
             },
             {
                 "name": "Right Cat, No Delay",
@@ -4323,10 +4397,22 @@
                 "url": "https://youtu.be/nlwL8abc-NM"
             },
             {
+                "name": "Left Cat, Delay",
+                "time": 42.29,
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/E1J4fchOH-Y"
+            },
+            {
+                "name": "Bones, Delay",
+                "time": 43.26,
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/KtiGoLTPUPE"
+            },
+            {
                 "title": "No Phase 2 Snipe"
             },
             {
-                "name": "Left Cat, Delay",
+                "name": "Left Cat, No Delay",
                 "time": 42.58,
                 "player": "myekul",
                 "url": "https://youtu.be/J8Ko-d3MMjo"
@@ -4336,6 +4422,12 @@
                 "time": 42.97,
                 "player": "myekul",
                 "url": "https://youtu.be/dqqT2n-83cw"
+            },
+            {
+                "name": "Bones, Delay",
+                "time": 43.88,
+                "player": "myekul",
+                "url": "https://youtu.be/BVuKSAHXZz4"
             },
             {
                 "title": "Other"
@@ -4437,9 +4529,9 @@
             },
             {
                 "name": "SLD 1P",
-                "time": 51.41,
-                "player": "Declined",
-                "url": "https://youtu.be/q1p4E3J7rKg"
+                "time": 51.34,
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/QPuDHAxyG7k"
             },
             {
                 "name": "LSL",
@@ -4490,7 +4582,7 @@
                 "name": "SLD",
                 "time": 49.79,
                 "player": "DaniStuff2345",
-                "url": "https://youtu.be/RxvuqdW8hxk"
+                "url": "https://youtu.be/LyFo_qMGylM"
             },
             {
                 "name": "LSL 3P",
@@ -4649,9 +4741,9 @@
         "wallywarbles": [
             {
                 "name": "",
-                "time": 47,
-                "player": "MarkinSws",
-                "url": "https://youtu.be/eDIzwacK1QM"
+                "time": 45.87,
+                "player": "Quincely0",
+                "url": "https://youtu.be/BxbmweaSDic"
             }
         ],
         "djimmithegreat": [
@@ -4665,9 +4757,9 @@
         "estherwinchester": [
             {
                 "name": "Luigi Swaps",
-                "time": 52.53,
-                "player": "GamerAttack27",
-                "url": "https://youtu.be/Uk-A0I48vbw?t=1157"
+                "time": 51.66,
+                "player": "Quincely0",
+                "url": "https://youtu.be/CjVqUTv0x1Q"
             }
         ],
         "beppitheclown": [
@@ -4681,9 +4773,9 @@
         "grimmatchstick": [
             {
                 "name": "3 Lasers, 2 Lasers, 2 Meteors",
-                "time": 46,
-                "player": "MarkinSws",
-                "url": "https://youtu.be/wsPFg12OtdQ"
+                "time": 45.95,
+                "player": "Quincely0",
+                "url": "https://youtu.be/_OkzGx_-AlA"
             },
             {
                 "name": "3 Lasers, 2 Meteors",
@@ -4751,9 +4843,9 @@
         "captainbrineybeard": [
             {
                 "name": "2-Gun, Gun",
-                "time": 37.98,
-                "player": "MarkinSws",
-                "url": "https://youtu.be/esv0BG2bPUI"
+                "time": 37.66,
+                "player": "Quincely0",
+                "url": "https://youtu.be/IM6hxa39Bdc"
             },
             {
                 "name": "Squid, Shark",
@@ -7299,10 +7391,35 @@
         ],
         "wernerwerman": [
             {
-                "name": "Charry Bombs (5)",
+                "name": "Cherry Bombs, Charge (5)",
                 "time": 31.99,
+                "rta": 35.19,
                 "player": "myekul",
                 "url": "https://youtu.be/qADIph_0U6I"
+            },
+            {
+                "name": "Cherry Bombs (6)",
+                "time": 34.22,
+                "rta": 36.49,
+                "player": "SBDWolf",
+                "url": "https://youtu.be/aIjXv5ghkDA"
+            },
+            {
+                "title": "Parries"
+            },
+            {
+                "name": "Catapult",
+                "time": "31.70",
+                "rta": 34.29,
+                "player": "SBDWolf",
+                "url": "https://youtu.be/L7ZlMM9wJoE"
+            },
+            {
+                "name": "Cherry Bombs, Catapult (5)",
+                "time": 32.03,
+                "rta": 34.63,
+                "player": "SBDWolf",
+                "url": "https://youtu.be/kDG_uvx594g"
             }
         ],
         "calamaria": [
@@ -7326,6 +7443,14 @@
                 "rta": 47.96,
                 "player": "SBDWolf",
                 "url": "https://youtu.be/sqHi8MqQNeQ"
+            }
+        ],
+        "sallystageplay": [
+            {
+                "name": "Umbrella",
+                "time": "43.60",
+                "player": "SBDWolf",
+                "url": "https://youtu.be/WKVmIe2CKr0"
             }
         ],
         "thedevil": [
@@ -7510,12 +7635,6 @@
                 "url": "https://youtu.be/SGydeioFbsw"
             },
             {
-                "name": "Bubbles (Slowest)",
-                "time": 41.19,
-                "player": "myekul",
-                "url": "https://youtu.be/ef9nND7GZ3Y"
-            },
-            {
                 "name": "Clap Pinwheel",
                 "time": 41.21,
                 "player": "myekul",
@@ -7598,6 +7717,14 @@
         ]
     },
     "300%": {
+        "estherwinchester": [
+            {
+                "name": "Cursed Relic",
+                "time": "1:09",
+                "player": "Jason2890",
+                "url": "https://youtu.be/Mnd40d_zFQ0"
+            }
+        ],
         "therootpack": [
             {
                 "name": "",
@@ -7638,6 +7765,14 @@
                 "url": "https://youtu.be/KFQ4Kt8h3_M"
             }
         ],
+        "djimmithegreat": [
+            {
+                "name": "Cursed Relic",
+                "time": "1:29",
+                "player": "Jason2890",
+                "url": "https://youtu.be/1YPta3AU0k4"
+            }
+        ],
         "beppitheclown": [
             {
                 "name": "",
@@ -7660,6 +7795,14 @@
                 "time": 43.86,
                 "player": "myekul",
                 "url": "https://youtu.be/ByBpDqdOZME"
+            }
+        ],
+        "drkahlsrobot": [
+            {
+                "name": "Cursed Relic",
+                "time": 58,
+                "player": "Jason2890",
+                "url": "https://youtu.be/UlhZuaDbvCQ"
             }
         ],
         "wernerwerman": [
@@ -7698,6 +7841,15 @@
             }
         ],
         "kingdice": [
+            {
+                "title": "File %"
+            },
+            {
+                "name": "Ms. Chalice",
+                "time": "2:08",
+                "player": "Jason2890",
+                "url": "https://www.twitch.tv/videos/2386651359?t=00h56m26s"
+            },
             {
                 "title": "Full Clear"
             },
@@ -7767,9 +7919,9 @@
         "pawns": [
             {
                 "name": "",
-                "time": 7.58,
-                "player": "Grondious",
-                "url": "https://www.youtube.com/watch?v=r1II7wwdhfY&t=3s"
+                "time": 6.65,
+                "player": "Declined",
+                "url": "https://youtu.be/TzmLfwN35Mk"
             }
         ],
         "knight": [
