@@ -556,12 +556,6 @@
                 "url": "https://youtu.be/W1JeK5sv-dM"
             },
             {
-                "name": "Waffle, Cupcake, Gumball",
-                "time": 32.93,
-                "player": "Quincely0",
-                "url": "https://youtu.be/7W21yqQzIww?si=5UqzS4bQmxxRxQRW&t=37"
-            },
-            {
                 "name": "Waffle, Cupcake, Jawbreaker",
                 "time": 33.81,
                 "player": "Quincely0",
@@ -810,6 +804,12 @@
                 "time": 34.31,
                 "player": "Quincely0",
                 "url": "https://youtu.be/8g6smujIG9s"
+            },
+            {
+                "name": "Waffle, Cupcake, Gumball",
+                "time": 32.93,
+                "player": "Quincely0",
+                "url": "https://youtu.be/7W21yqQzIww?si=5UqzS4bQmxxRxQRW&t=37"
             },
             {
                 "name": "Waffle, Jawbreaker, Candy Corn",
@@ -2704,9 +2704,9 @@
             },
             {
                 "name": "7 Flies, Bulls",
-                "time": 32.51,
-                "player": "Yuka",
-                "url": "https://youtu.be/hCBQ0cEAAQQ"
+                "time": 32.24,
+                "player": "graven_",
+                "url": "https://youtu.be/jRmo-ECapmE"
             },
             {
                 "name": "7 Flies, Snakes",
@@ -2777,7 +2777,7 @@
                 "title": "Parryless"
             },
             {
-                "name": "4 Bounce",
+                "name": "5 Bounce",
                 "time": 16.96,
                 "player": "Yuka",
                 "url": "https://youtu.be/w5aH_meFCJg"
@@ -2792,7 +2792,7 @@
                 "url": "https://youtu.be/KMAPzlswXvY"
             },
             {
-                "name": "4 Bounce, Triple Triple",
+                "name": "5 Bounce, Triple Triple",
                 "time": 16.19,
                 "rta": 16.56,
                 "player": "Yuka",
@@ -3071,9 +3071,9 @@
             },
             {
                 "name": "Luigi Swaps",
-                "time": 12.79,
-                "player": "Yuka",
-                "url": "https://youtu.be/ZUdIvul0nho?t=10"
+                "time": 12.77,
+                "player": "Rayted",
+                "url": "https://youtu.be/Y-g-wnpubdg"
             },
             {
                 "name": "No Luigi Swaps",
@@ -3092,7 +3092,9 @@
             }
         ],
         "sallystageplay": [
-            {"title":"Triples"},
+            {
+                "title": "Triples"
+            },
             {
                 "name": "Phase 3 K.O.",
                 "time": 33.18,
@@ -3105,7 +3107,9 @@
                 "player": "graven_",
                 "url": "https://youtu.be/ff8j8INPA7w?t=2"
             },
-            {"title":"Doubles"},
+            {
+                "title": "Doubles"
+            },
             {
                 "name": "Phase 4 K.O.",
                 "time": 35.84,
@@ -3262,6 +3266,15 @@
             }
         ],
         "thedevil": [
+            {
+                "title": "Head Skip"
+            },
+            {
+                "name": "Clap Ring Clap",
+                "time": 35.35,
+                "player": "graven_",
+                "url": "https://youtu.be/5esQJGDi670?t=4"
+            },
             {
                 "title": "Freeze Dragon"
             },
@@ -3681,16 +3694,16 @@
         "beppitheclown": [
             {
                 "name": "Parryless",
-                "time": 57.97,
-                "player": "Quincely0",
-                "url": "https://youtu.be/QKEjsAgpQps"
+                "time": 57.93,
+                "player": "Mulks",
+                "url": "https://youtu.be/vGRCaBWPxas"
             },
             {
                 "name": "Parries",
-                "time": 57.81,
-                "rta": "58.37",
-                "player": "Quincely0",
-                "url": "https://youtu.be/DqzELZLfmho"
+                "time": 56.88,
+                "rta": 57.61,
+                "player": "Mulks",
+                "url": "https://youtu.be/8t_YhjQe0pI"
             }
         ],
         "drkahlsrobot": [
@@ -4085,9 +4098,9 @@
             },
             {
                 "name": "Cauldron",
-                "time": 45.14,
+                "time": 44.87,
                 "player": "ExclamationMarkYT",
-                "url": "https://youtu.be/rGGqCMKpMj4",
+                "url": "https://youtu.be/rm-XDLrCgeI",
                 "viable": "It goes for Glumstone Glitch, which is risky and difficult."
             },
             {
@@ -4362,19 +4375,41 @@
         ],
         "mortimerfreeze": [
             {
-                "name": "",
-                "time": 38.15,
-                "player": "myekul",
-                "url": "https://youtu.be/ycEX2EKm3rc"
+                "title": "1 Snowball Double"
             },
             {
-                "name": "2 HP Strat",
+                "name": "Roll Slam",
+                "time": 36.96,
+                "player": "myekul",
+                "url": "https://youtu.be/moUZW2v36hY",
+                "viable": "It anticipates a 2nd roll, which often results in timeloss."
+            },
+            {
+                "name": "1-Charge Final",
+                "time": 37.89,
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/Pq9tNNRYyRM"
+            },
+            {
+                "title": "2 Snowball Doubles"
+            },
+            {
+                "name": "2 Snowball Doubles",
+                "time": 36.69,
+                "player": "myekul",
+                "url": "https://youtu.be/HygAV9r_7E0"
+            },
+            {
+                "title": "Safe Strats"
+            },
+            {
+                "name": "Fridge",
                 "time": 38.71,
                 "player": "myekul",
                 "url": "https://youtu.be/yA2vgYGmhpg"
             },
             {
-                "name": "2 HP Strat, 1-Charge Final",
+                "name": "Fridge, 1-Charge Final",
                 "time": 38.75,
                 "player": "myekul",
                 "url": "https://youtu.be/CDXMQBMj3xo"
@@ -7965,9 +8000,9 @@
         "angelanddemon": [
             {
                 "name": "",
-                "time": 22.28,
+                "time": 21.92,
                 "player": "myekul",
-                "url": "https://youtu.be/im-gVejPDAk"
+                "url": "https://youtu.be/Y93msc73k0M"
             }
         ],
         "treetoptrouble": [

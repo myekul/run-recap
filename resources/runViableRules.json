@@ -1,0 +1,128 @@
+{
+    "1.1+": {
+        "ribbyandcroaks": [
+            "No Phase 1 Triples."
+        ],
+        "goopylegrande": [
+            "Must be a 6+ bounce fight."
+        ],
+        "baronessvonbonbon": [
+            "For miniboss 1:",
+            ">Opening Lobbers must be compatible with all minibosses.",
+            ">You are only allowed to damage boost on Waffle.",
+            "For minibosses 2 and 3:",
+            ">You must step out if Cupcake has not appeared yet.",
+            ">'Stepping out' means doing a walking Lobber trap after the EX.",
+            "Never go down to 1 HP before Waffle or Gumball.",
+            "No triples before Waffle.",
+            "No anticipating minibosses in any way.",
+            ">Reaction times must be >6 frames or 0.1s.",
+            "No up+down EXs."
+        ],
+        "beppitheclown": [
+            "No 2-cycle."
+        ],
+        "drkahlsrobot": [
+            "No TAS EX.",
+            "No Heart Clip."
+        ],
+        "captainbrineybeard": [
+            "No 2-cycle."
+        ],
+        "phantomexpress": [
+            "Only 1 EX in Phase 1.",
+            "Never go down to 1 HP before Phase 3."
+        ],
+        "thedevil": [
+            "No Spider's Kiss."
+        ]
+    },
+    "NMG": {
+        "ribbyandcroaks": [
+            "No Flies Regular Skip."
+        ],
+        "goopylegrande": [
+            "Only 2 doubles allowed, from the Triple Triple alignment."
+        ],
+        "cagneycarnation": [
+            "No doubles."
+        ],
+        "baronessvonbonbon": [
+            "No gumball quick kill."
+        ],
+        "wernerwerman": [
+            "Only 1 double allowed, at the Phase 1/2 sprite swap."
+        ],
+        "captainbrineybeard": [
+            "No squid doubles."
+        ]
+    },
+    "DLC L/S": {
+        "glumstonethegiant": [
+            "No Glumstone Glitch.",
+            "No doubles."
+        ],
+        "mortimerfreeze": [
+            "No doubles."
+        ],
+        "thehowlingaces": [
+            "No doubles."
+        ],
+        "moonshinemob": [
+            "No Phase 1 doubles.",
+            "No Phase 1 2-cycle."
+        ],
+        "chefsaltbaker": [
+            "No Phase 2 parries.",
+            "No Phase 2 doubles."
+        ]
+    },
+    "DLC C/S": {
+        "mortimerfreeze": [
+            "No anticipating a 2nd roll."
+        ],
+        "thehowlingaces": [
+            "No laser guessing."
+        ],
+        "moonshinemob": [
+            "No Phase 1 2-cycle.",
+            "No snout guessing."
+        ],
+        "chefsaltbaker": [
+            "No Phase 2 parries.",
+            "No Willy-Nilly Chargimate.",
+            "No 3+3."
+        ]
+    },
+    "DLC+Base L/S": {
+        "glumstonethegiant": [
+            "No Glumstone Glitch.",
+            "No doubles."
+        ],
+        "mortimerfreeze": [
+            "No doubles."
+        ],
+        "thehowlingaces": [
+            "No doubles."
+        ],
+        "moonshinemob": [
+            "No Phase 1 doubles.",
+            "No Phase 1 2-cycle."
+        ],
+        "chefsaltbaker": [
+            "No Phase 2 parries.",
+            "No Phase 2 doubles."
+        ],
+        "wernerwerman": [
+            "Only 1 double allowed, at the Phase 1/2 sprite swap."
+        ]
+    },
+    "DLC+Base C/S": {
+        "wernerwerman": [
+            "No Charge doubles."
+        ],
+        "phantomexpress": [
+            "No Phase 2 1-cycle."
+        ]
+    }
+}

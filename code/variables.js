@@ -61,6 +61,7 @@ let onlyShowDeathless = false
 // Alt Strats
 
 let alt
+let runViableRules
 let altStratNum = 0
 let altStratLevel
 

@@ -1,14 +1,16 @@
 async function prepareLocalData() {
-    const [scenes, rrcData, commBestData, altData, runViableData, vanillaData] = await Promise.all([
+    const [scenes, rrcData, commBestData, altData, runViableData, runViableRulesData, vanillaData] = await Promise.all([
         fetch('resources/scenes.json').then(r => r.json()),
         fetch('resources/rrcData.json').then(r => r.json()),
         fetch('resources/commBest.json').then(r => r.json()),
         fetch('resources/alt.json').then(r => r.json()),
         fetch('resources/runViable.json').then(r => r.json()),
+        fetch('resources/runViableRules.json').then(r => r.json()),
         fetch('resources/vanilla.json').then(r => r.json())
     ])
     alt = altData
     runViable = runViableData
+    runViableRules = runViableRulesData
     vanilla = vanillaData
     commBest = commBestData
     runViable['DLC+Base L/S DLC First'] = { ...runViable['DLC L/S'], ...runViable['DLC+Base L/S DLC First'] }

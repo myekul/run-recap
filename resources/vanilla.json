@@ -152,6 +152,11 @@
             "player": "Yuka",
             "url": "https://youtu.be/VC-U4nQZF0g?t=42"
         },
+        "sallystageplay": {
+            "time": 35,
+            "player": "Yuka",
+            "url": "https://youtu.be/76p70xDpB2g?t=970"
+        },
         "wernerwerman": {
             "time": 26.72,
             "player": "Yuka",
@@ -183,6 +188,11 @@
             "time": 35.13,
             "player": "SBDWolf",
             "url": "https://www.twitch.tv/sbdwolf/clip/LachrymoseDifferentPastaHoneyBadger-d5IGUKvTWxM9jq_a?range=30d"
+        },
+        "ribbyandcroaks": {
+            "time": "47.30",
+            "player": "MarkinSws",
+            "url": "https://youtu.be/9vn8QhKonx8?t=27"
         },
         "cagneycarnation": {
             "time": 35.95,
@@ -234,9 +244,9 @@
             "url": "https://youtu.be/e3hJNxOG_mQ"
         },
         "mortimerfreeze": {
-            "time": 38.47,
+            "time": 37.85,
             "player": "myekul",
-            "url": "https://youtu.be/hYkCoXfQwM8?t=317"
+            "url": "https://youtu.be/BRQ49Usijtg"
         },
         "thehowlingaces": {
             "time": 42.97,
