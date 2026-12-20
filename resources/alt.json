@@ -1120,9 +1120,9 @@
             },
             {
                 "name": "3B++, 5B",
-                "time": 39.08,
-                "player": "lewzr",
-                "url": "https://youtu.be/dRBf65r1Nq0?si=PPGs-fzlCp33jQxr&t=42"
+                "time": 35.97,
+                "player": "Quincely0",
+                "url": "https://youtu.be/uZ8mqSgTapc"
             },
             {
                 "name": "5B, 4B+",
@@ -1171,6 +1171,12 @@
             },
             {
                 "name": "Super Beppi Skip",
+                "time": "44.70",
+                "player": "Quincely0",
+                "url": "https://youtu.be/37rA1Gnzx1c"
+            },
+            {
+                "name": "Super Duper Beppi Skip",
                 "time": 46.73,
                 "player": "Yuka",
                 "url": "https://youtu.be/knhwgvoDpuI"
@@ -1626,9 +1632,9 @@
             },
             {
                 "name": "4-Gun",
-                "time": 36.45,
-                "player": "SBDWolf",
-                "url": "https://youtu.be/41RoQj0EIMQ"
+                "time": 35.99,
+                "player": "Quincely0",
+                "url": "https://youtu.be/ZsRIdAZulLg"
             },
             {
                 "name": "Dogfish",
@@ -3197,6 +3203,24 @@
                 "time": 36.73,
                 "player": "Fintan0",
                 "url": "https://youtu.be/w529zPn3L2M"
+            },
+            {
+                "name": "Pufferfish, Ghosts",
+                "time": 36.73,
+                "player": "graven_",
+                "url": "https://youtu.be/rkNVlzXlmGQ"
+            },
+            {
+                "name": "Yellow Fish, Seahorse",
+                "time": 38.78,
+                "player": "graven_",
+                "url": "https://youtu.be/MbMKnXIRTdA"
+            },
+            {
+                "name": "Red Fish, Seahorse",
+                "time": 38.79,
+                "player": "graven_",
+                "url": "https://youtu.be/nFizajliQ7o"
             }
         ],
         "phantomexpress": [
@@ -3228,17 +3252,17 @@
         "kingdice": [
             {
                 "name": "2-4-9",
-                "time": "1:22.57",
+                "time": "1:22.40",
                 "player": "graven_",
-                "url": "https://youtu.be/wJPHS_n2q0Y"
+                "url": "https://youtu.be/QNZ1A4ueJuI"
             }
         ],
         "chipsbettigan": [
             {
                 "name": "",
-                "time": "10.70",
+                "time": "10.52",
                 "player": "graven_",
-                "url": "https://youtu.be/sY0y0UTgLn0"
+                "url": "https://youtu.be/7cNXeY2Rxdc"
             }
         ],
         "pipanddot": [
@@ -3694,9 +3718,9 @@
         "beppitheclown": [
             {
                 "name": "Parryless",
-                "time": 57.93,
+                "time": 57.45,
                 "player": "Mulks",
-                "url": "https://youtu.be/vGRCaBWPxas"
+                "url": "https://youtu.be/CZTb9cym6k8"
             },
             {
                 "name": "Parries",
@@ -4188,10 +4212,10 @@
             },
             {
                 "name": "1 Nuke",
-                "time": 59.34,
-                "rta": "1:01.71",
-                "player": "Quincely0",
-                "url": "https://youtu.be/mFQMrdYSZyA"
+                "time": 59.58,
+                "rta": "1:01.43",
+                "player": "ExclamationMarkYT",
+                "url": "https://youtu.be/aBEID42xZi8"
             },
             {
                 "name": "2 Nuke",
@@ -5576,16 +5600,16 @@
         ],
         "wernerwerman": [
             {
+                "name": "Cherry Bombs, Charge",
+                "time": 43.88,
+                "player": "myekul",
+                "url": "https://youtu.be/GT5o6dSfqF8"
+            },
+            {
                 "name": "Catapult, Charge",
                 "time": 44.31,
                 "player": "myekul",
                 "url": "https://youtu.be/p3jAlGdDlJ8"
-            },
-            {
-                "name": "Cherry Bombs, Charge",
-                "time": 46.57,
-                "player": "myekul",
-                "url": "https://www.youtube.com/watch?v=hwv5dQf1nK8&t=1823s"
             },
             {
                 "name": "Cherry Bombs, Catapult",
@@ -6985,10 +7009,16 @@
         ],
         "mortimerfreeze": [
             {
-                "name": "",
+                "name": "No Snowball Doubles",
                 "time": 46.85,
                 "player": "myekul",
                 "url": "https://youtu.be/MxAnE209MYs"
+            },
+            {
+                "name": "2 Snowball Doubles",
+                "time": 44.96,
+                "player": "myekul",
+                "url": "https://youtu.be/CWXMLun-cwY"
             }
         ],
         "thehowlingaces": [
@@ -7399,6 +7429,17 @@
                 "url": "https://youtu.be/Nds19oTMQYU"
             }
         ],
+        "beppitheclown": [
+            {
+                "title": "Coffee"
+            },
+            {
+                "name": "3B, 2B+",
+                "time": 36.81,
+                "player": "Mulks",
+                "url": "https://youtu.be/d8C56TBYywc"
+            }
+        ],
         "grimmatchstick": [
             {
                 "name": "",
@@ -7411,10 +7452,10 @@
         "rumorhoneybottoms": [
             {
                 "name": "Middle",
-                "time": 32.95,
-                "rta": "35.60",
+                "time": 32.14,
+                "rta": 35.04,
                 "player": "SBDWolf",
-                "url": "https://youtu.be/cWEyHhfdQO0"
+                "url": "https://youtu.be/nYztt_7QOkw"
             },
             {
                 "name": "Orbs",
