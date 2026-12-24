@@ -11,7 +11,7 @@ function modalSubmit() {
             bossSelectHTML += `</optgroup>`
         }
     })
-    if (runRecapCategory.name == 'Other' && [ALL_RUNNGUNS].includes(altStratOther)) {
+    if (runRecapCategory.name == 'Other' && ALL_RUNNGUNS.includes(altStratOther)) {
         const levels = altStratOther == '300%' ? OTHER_LEVELS : OTHER_LEVELS.slice(-5)
         bossSelectHTML += `<optgroup label='Other'>`
         levels.forEach(level => {

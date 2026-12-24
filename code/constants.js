@@ -8,17 +8,17 @@ const OTHER_LEVELS = ['Pawns', 'Knight', 'Bishop', 'Rook', 'Queen', 'Angel & Dem
 const ALT_STRAT_CATEGORIES = ['1.1+', 'Legacy', 'NMG', 'DLC L/S', 'DLC C/S', 'DLC+Base L/S', 'DLC+Base L/S DLC First', 'DLC+Base C/S']
 const OTHER_CATEGORIES = [
     ['1.1+ Simple', '1.1+ Expert', 'Legacy Simple', 'NMG P/S', 'NMG R/S', 'NMG Simple P/S', 'NMG Expert', 'Low% 1.1+', 'Low% Legacy', '100% 1.1+', '100% NMG', 'All Flags 1.1+', 'OG Charge'],
-    ['DLC Low%', 'DLC C/T', 'DLC R/S', 'DLC P/S', 'DLC Charmless', 'DLC OG Charge', 'DLC Expert', 'DLC+Base Simple L/S', 'DLC+Base Simple C/S', '300%'],
+    ['DLC Low%', 'DLC C/T', 'DLC R/S', 'DLC P/S', 'DLC Charmless', 'DLC OG Charge', 'DLC Simple', 'DLC Expert', 'DLC+Base Simple L/S', 'DLC+Base Simple C/S', '300%'],
 ]
 const BASE_SIMPLE = ['1.1+ Simple', 'Legacy Simple', 'NMG Simple P/S']
 const DLCBASE_SIMPLE = ['DLC+Base Simple L/S', 'DLC+Base Simple C/S']
-const MISC_DLC = ['DLC Low%', 'DLC C/T', 'DLC R/S', 'DLC P/S', 'DLC Charmless', 'DLC Expert', 'DLC+Base Simple L/S', 'DLC+Base Simple C/S', '300%']
+const MISC_DLC = ['DLC Low%', 'DLC C/T', 'DLC R/S', 'DLC P/S', 'DLC Charmless', 'DLC Simple', 'DLC Expert', 'DLC+Base Simple L/S', 'DLC+Base Simple C/S', '300%']
 
 const NO_FOLLIES = ['Low% 1.1+', 'Low% Legacy', 'NMG P/S', 'NMG Simple P/S']
 
 const ALL_RUNNGUNS = ['All Flags 1.1+', '100% 1.1+', '100% NMG', '300%']
 
-const JUST_DLC = ['DLC Low%', 'DLC C/T', 'DLC R/S', 'DLC P/S', 'DLC Charmless', 'DLC OG Charge', 'DLC Expert']
+const JUST_DLC = ['DLC Low%', 'DLC C/T', 'DLC R/S', 'DLC P/S', 'DLC Charmless', 'DLC OG Charge', 'DLC Simple', 'DLC Expert']
 const DUPLICATE_FOLLIES_1_1 = ['100% 1.1+', '1.1+ Simple', '1.1+ Expert', 'Legacy Simple']
 const DUPLICATE_FOLLIES_NMG = ['100% NMG', 'NMG P/S', 'NMG R/S', 'NMG Expert', 'DLC L/S', 'DLC C/S', 'DLC+Base L/S', 'DLC+Base L/S DLC First', 'DLC+Base C/S', ...MISC_DLC]
 const DUPLICATE_MAUS = ['100% 1.1+', '100% NMG', 'DLC C/S', 'DLC+Base L/S', 'DLC+Base L/S DLC First', 'DLC+Base C/S', ...MISC_DLC]
@@ -49,6 +49,7 @@ const LOADOUTS_ADDITION = {
     'DLC Low%': ['peashooter'],
     'DLC Charmless': ['charge', 'twist-up'],
     'DLC OG Charge': ['charge'],
+    'DLC Simple': ['lobber', 'spread'],
     'DLC Expert': ['charge', 'spread'],
     'Low% 1.1+': ['peashooter'],
     'Low% Legacy': ['peashooter'],
@@ -97,7 +98,7 @@ const ATTACKS = {
     calamaria: ['Pufferfish', 'Turtle', 'Seahorse', 'Ghosts', 'Red Fish', 'Yellow Fish'],
     thedevil: ['Clap', 'Bubbles', 'Ring', 'Pinwheel', 'Dragon', 'Spider'],
     glumstonethegiant: ['Cauldron', 'Geese', 'Bear'],
-    chefsaltbaker: ['L', 'S', 'D', '-']
+    chefsaltbaker: ['L', 'S', 'D', 'B']
 }
 
 const STATS_CONFIG = {

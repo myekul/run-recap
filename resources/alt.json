@@ -39,9 +39,9 @@
             },
             {
                 "name": "1 Ledge Clip",
-                "time": 32.25,
-                "player": "ClipBoardGuy",
-                "url": "https://www.youtube.com/watch?v=a0G4GsgI04c&t=37s"
+                "time": 32.22,
+                "player": "Mulks",
+                "url": "https://youtu.be/VmpfDrbjE-s"
             },
             {
                 "name": "Ninja Clip",
@@ -57,9 +57,9 @@
             },
             {
                 "name": "TwoTone Hop",
-                "time": 34.61,
+                "time": 34.52,
                 "player": "Mulks",
-                "url": "https://youtu.be/w_vf0Awt7ak"
+                "url": "https://youtu.be/qsEqgh8y28M"
             },
             {
                 "name": "Acorn Maker Kill",
@@ -3443,9 +3443,9 @@
             },
             {
                 "name": "TwoTone Hop",
-                "time": 34.61,
+                "time": 34.52,
                 "player": "Mulks",
-                "url": "https://youtu.be/w_vf0Awt7ak"
+                "url": "https://youtu.be/qsEqgh8y28M"
             },
             {
                 "name": "Acorn Maker Kill",
@@ -4319,7 +4319,7 @@
                 "url": "https://youtu.be/XCph9LTdJHU"
             },
             {
-                "name": "L-LD 4+1 Shakers",
+                "name": "LBLD 4+1 Shakers",
                 "time": 51.36,
                 "player": "ExclamationMarkYT",
                 "url": "https://youtu.be/jMdRZ4RQ1yk"
@@ -4331,7 +4331,7 @@
                 "url": "https://youtu.be/N1Un3DslSRI?t=9"
             },
             {
-                "name": "L-SL",
+                "name": "LBSL",
                 "time": 52.49,
                 "player": "MarkinSws",
                 "url": "https://youtu.be/RRHoTUQKf4o"
@@ -4340,19 +4340,19 @@
                 "title": "2.5-cycle"
             },
             {
-                "name": "D-S",
+                "name": "DBS",
                 "time": 49.85,
                 "player": "GamerAttack27",
                 "url": "https://youtu.be/gfTbIzo7kH4"
             },
             {
-                "name": "L-L",
+                "name": "LBL",
                 "time": 51.16,
                 "player": "GamerAttack27",
                 "url": "https://youtu.be/Xeam7xucfFM"
             },
             {
-                "name": "L-S",
+                "name": "LBS",
                 "time": 53.08,
                 "player": "ExclamationMarkYT",
                 "url": "https://youtu.be/RRyPkfHkqTw"
@@ -4582,9 +4582,9 @@
             },
             {
                 "name": "SLD 2P",
-                "time": 51.19,
+                "time": 50.82,
                 "player": "DaniStuff2345",
-                "url": "https://youtu.be/1FH0an7BqfM"
+                "url": "https://youtu.be/pZAAf4c_zuM"
             },
             {
                 "name": "SLD 1P",
@@ -4606,15 +4606,15 @@
             },
             {
                 "name": "LDL 1P",
-                "time": 51.97,
+                "time": 51.74,
                 "player": "DaniStuff2345",
-                "url": "https://youtu.be/rnaIYg1TGk0"
+                "url": "https://youtu.be/MojybGbJVsw"
             },
             {
                 "name": "LDS 1P",
-                "time": 51.91,
-                "player": "myekul",
-                "url": "https://www.youtube.com/watch?v=z23DklK7ETg&t=644s"
+                "time": 51.64,
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/UFXdr0kzwHM"
             },
             {
                 "name": "LDS 2P",
@@ -4623,13 +4623,31 @@
                 "url": "https://youtu.be/YfTf3qrBdp8"
             },
             {
-                "name": "L-LD 1P",
+                "name": "SDL 1P",
+                "time": 51.88,
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/nU4UvQSRFXw"
+            },
+            {
+                "name": "LBLD 1P",
                 "time": 53.53,
                 "player": "myekul",
                 "url": "https://youtu.be/Lsy9wrBqzt4"
             },
             {
-                "name": "DL-S",
+                "name": "LDBS",
+                "time": 54.05,
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/sKbalqEAmkw"
+            },
+            {
+                "name": "LBSL",
+                "time": "54.40",
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/yG1k3CJ7nMk"
+            },
+            {
+                "name": "DLBS",
                 "time": 55.61,
                 "player": "myekul",
                 "url": "https://www.youtube.com/watch?v=aY1sYbafaFA&t=646s"
@@ -4652,9 +4670,15 @@
             },
             {
                 "name": "LSL 2P",
-                "time": 50.42,
+                "time": 50.25,
                 "player": "myekul",
-                "url": "https://youtu.be/BQ_izsT3P5c"
+                "url": "https://youtu.be/PPDgrgzRvF4"
+            },
+            {
+                "name": "LDS",
+                "time": 50.18,
+                "player": "DaniStuff2345",
+                "url": "https://youtu.be/LM_xla0rmG8"
             },
             {
                 "name": "LDL",
@@ -4664,48 +4688,48 @@
             },
             {
                 "name": "DLS 2P",
-                "time": "50.80",
+                "time": "50.72",
                 "player": "DaniStuff2345",
-                "url": "https://youtu.be/Y93ZHSW0XN4"
+                "url": "https://youtu.be/EYAykBuQ0mg"
             },
             {
                 "name": "DLS 1P",
-                "time": 51.44,
+                "time": 51.23,
                 "player": "DaniStuff2345",
-                "url": "https://youtu.be/5Z3fwoTyRAI"
+                "url": "https://youtu.be/AEj7D44nxkU"
             },
             {
-                "name": "S-LD",
+                "name": "SBLD",
                 "time": 51.99,
                 "player": "DaniStuff2345",
                 "url": "https://youtu.be/KPEontdTXGQ"
             },
             {
-                "name": "L-LD",
+                "name": "LBLD",
                 "time": 51.77,
                 "player": "DaniStuff2345",
                 "url": "https://youtu.be/L1HiPDE_Ujg"
             },
             {
-                "name": "D-SD",
+                "name": "DBSD",
                 "time": 52.42,
                 "player": "DaniStuff2345",
                 "url": "https://youtu.be/WeqrsqhZFSU"
             },
             {
-                "name": "LD-S",
+                "name": "LDBS",
                 "time": 52.69,
                 "player": "DaniStuff2345",
                 "url": "https://youtu.be/UiW3tlUpacI"
             },
             {
-                "name": "L-SL",
-                "time": 52.89,
+                "name": "LBSL",
+                "time": 52.88,
                 "player": "DaniStuff2345",
-                "url": "https://youtu.be/qI8ZS13xZdI"
+                "url": "https://youtu.be/hxT4UxMMWWo"
             },
             {
-                "name": "DL-S",
+                "name": "DLBS",
                 "time": 53.54,
                 "player": "DaniStuff2345",
                 "url": "https://youtu.be/J0Ko6aM_sAg"
@@ -4714,13 +4738,13 @@
                 "title": "Baby Chargimate"
             },
             {
-                "name": "L-LD 5+3",
+                "name": "LBLD 5+3",
                 "time": 53.47,
                 "player": "myekul",
                 "url": "https://youtu.be/DVHcisMA0PA"
             },
             {
-                "name": "S-LS 5+3",
+                "name": "SBLS 5+3",
                 "time": 54.66,
                 "player": "myekul",
                 "url": "https://youtu.be/730O9K-ssIA"
@@ -4742,18 +4766,18 @@
             },
             {
                 "name": "DLS",
-                "time": 50.17,
+                "time": 50.11,
                 "player": "DaniStuff2345",
-                "url": "https://youtu.be/waI6owU71Ek"
+                "url": "https://youtu.be/4EaCJa7wZkk"
             },
             {
-                "name": "L-LD",
+                "name": "LBLD",
                 "time": 50.85,
                 "player": "DaniStuff2345",
                 "url": "https://youtu.be/5c0wpy3bKO4"
             },
             {
-                "name": "S-LS",
+                "name": "SBLS",
                 "time": 52.28,
                 "player": "DaniStuff2345",
                 "url": "https://youtu.be/UIGN8hF5FYo"
@@ -4762,25 +4786,25 @@
                 "title": "2.5-cycle"
             },
             {
-                "name": "S-L 8+3",
+                "name": "SBL 8+3",
                 "time": 51.44,
                 "player": "DaniStuff2345",
                 "url": "https://youtu.be/OSPUMGk_U30"
             },
             {
-                "name": "L-L 9+3",
+                "name": "LBL 9+3",
                 "time": 52.73,
                 "player": "DaniStuff2345",
                 "url": "https://youtu.be/8uw6Vd6bpE8"
             },
             {
-                "name": "L-S 9+3",
+                "name": "LBS 9+3",
                 "time": 53.12,
                 "player": "Declined",
                 "url": "https://youtu.be/8ERfnqB8J20"
             },
             {
-                "name": "D-S 9+3",
+                "name": "DBS 9+3",
                 "time": 53.16,
                 "player": "myekul",
                 "url": "https://youtu.be/H_DfufgPJOI"
@@ -6795,7 +6819,7 @@
         ],
         "chefsaltbaker": [
             {
-                "name": "DL-S",
+                "name": "DLBS",
                 "time": "1:22.59",
                 "player": "Chory",
                 "url": "https://youtu.be/-zI4zWejAgw"
@@ -6846,7 +6870,7 @@
                 "title": "Half Chargimate"
             },
             {
-                "name": "LD-S",
+                "name": "LDBS",
                 "time": "1:02.23",
                 "player": "HappyWolf",
                 "url": "https://www.youtube.com/watch?v=m8NsW68dhfc&t=436s"
@@ -6977,7 +7001,7 @@
                 "title": "Twistimate"
             },
             {
-                "name": "LS-L",
+                "name": "LSBL",
                 "time": 56.01,
                 "player": "myekul",
                 "url": "https://youtu.be/h1-75Zvp-PQ"
@@ -7052,6 +7076,16 @@
             }
         ]
     },
+    "DLC Simple": {
+        "glumstonethegiant": [
+            {
+                "name": "Cauldron, Geese",
+                "time": 31.94,
+                "player": "WoskiBoy",
+                "url": "https://www.twitch.tv/videos/2967100580"
+            }
+        ]
+    },
     "DLC Expert": {
         "glumstonethegiant": [
             {
@@ -7104,7 +7138,7 @@
                 "title": "3+1 M-Swaps"
             },
             {
-                "name": "SL-L 7+3",
+                "name": "SLBL 7+3",
                 "time": 57.78,
                 "player": "myekul",
                 "url": "https://youtu.be/fSLf4i6vKfE"
@@ -7113,7 +7147,7 @@
                 "title": "4+1 M-Swaps"
             },
             {
-                "name": "LD-S 7+3",
+                "name": "LDBS 7+3",
                 "time": 56.48,
                 "player": "DaniStuff2345",
                 "url": "https://youtu.be/kOql88aYClY"
@@ -7564,8 +7598,15 @@
                 "player": "SBDWolf",
                 "url": "https://youtu.be/90TTzr6cwLs"
             },
+            {"title":"No Smoke Bomb"},
             {
-                "name": "No Smoke Bomb",
+                "name": "Shooting Range Kill",
+                "time": 42.97,
+                "player": "SBDWolf",
+                "url": "https://youtu.be/3XpMnclM4R8"
+            },
+            {
+                "name": "",
                 "time": 43.87,
                 "player": "SBDWolf",
                 "url": "https://youtu.be/7s-uq-HNvH4"
@@ -7582,9 +7623,9 @@
         "ruggedridge": [
             {
                 "name": "",
-                "time": "1:09.95",
+                "time": "1:09.83",
                 "player": "SBDWolf",
-                "url": "https://youtu.be/EIgEHoMFnbU"
+                "url": "https://youtu.be/gi8Vx_UiqHo"
             },
             {
                 "name": "No Floor Clip",
